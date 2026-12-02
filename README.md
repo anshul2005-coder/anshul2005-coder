@@ -29,4 +29,4 @@ Seeking entry-level opportunities as an **IT Service Desk Analyst, IT Support En
 
 ### 📫 Connect With Me
 
-- **LinkedIn:** [https://www.linkedin.com/in/anshul-shrivastava-da]
+- **LinkedIn:** [https://www.linkedin.com/in/anshul-shrivastava-IT]
