@@ -1,30 +1,32 @@
-Hi, there! I'm Anshul 👋
+### Hi there, I'm Anshul Shrivastava 👋
 
-An aspiring Data Analyst focused on transforming complex datasets into actionable business insights and impactful visual narratives. I specialize in data cleaning, exploratory data analysis (EDA), and building intuitive interactive dashboards.
+I'm a BCA graduate aspiring to build a career in **IT Support, Service Desk Operations, and IT Infrastructure**. I'm passionate about troubleshooting technical issues, supporting end users, and understanding how enterprise IT environments operate.
 
-🛠️ Technical Toolkit & Skills
+### 🛠️ Technical Skills & Tools
 
-Data Analysis & Scripting: Python (Pandas, NumPy)
-Data Visualization & Analytics: Power BI, Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP, Power Query)
-Data Libraries: Matplotlib, Seaborn
-Database Management: SQL (MySQL)
-Version Control & Platforms: Git, GitHub, HackerRank
+- **Operating Systems:** Windows 10/11, Windows Server 2022
+- **Identity & Access Management:** Active Directory, User & Group Management, Organizational Units (OUs), Group Policy (GPO)
+- **Networking:** TCP/IP, DNS, DHCP, VPN, IP Configuration, Network Troubleshooting
+- **System Diagnostics:** Command Prompt, PowerShell Basics, Event Viewer, Device Manager, Remote Desktop
+- **IT Service Management:** Incident Management, Ticket Management, Issue Prioritization, Documentation, Escalation Procedures
+- **Ticketing Tools:** osTicket
 
-📊 Core Analytics Interests & Focus
+### 💻 Hands-On Projects
 
-Exploratory Data Analysis (EDA): Uncovering hidden patterns, identifying anomalies, and checking assumptions within structural data.
-Data Visualization & Storytelling: Designing intuitive, user-friendly dashboards that allow stakeholders to grasp complex metrics at a single glance.
-Database Optimization: Writing clean, efficient SQL queries, joins, and subqueries to extract targeted insights from relational databases.
-Predictive Insights: Utilizing Python libraries to analyze historical trends and help forecast potential business outcomes.
+- **Windows Troubleshooting & Technical Support:** Documented practical troubleshooting scenarios involving common Windows, networking, connectivity, and user-access issues, including diagnostic steps and resolutions.
+- **IT Support & Service Desk Lab:** Building a hands-on service desk environment involving user administration, technical troubleshooting, ticket lifecycle management, incident resolution, and support documentation.
 
-📈 Profiles & Professional Achievements
+### 📚 Currently Learning
 
-🌟 HackerRank: 5-Star Certified in SQL
-💻 GitHub Portfolio: Currently developing end-to-end data projects showcasing data cleaning, SQL analysis, and dashboard deployment.
+- ITIL fundamentals and IT Service Management
+- Active Directory and Windows Server Administration
+- PowerShell scripting and automation
+- Enterprise networking and infrastructure fundamentals
 
-🚀 My Data Workflow Approach
+### 🎯 Career Goals
 
-Extract: Pulling data from diverse sources, including relational databases and flat files.
-Clean & Transform: Standardizing data formats, handling missing values, and engineering features using Python or SQL.
-Analyze & Model: Running statistical aggregations to find trends, correlations, and business performance metrics.
-Visualize & Deliver: Building interactive reports in Power BI to present clear answers to crucial business questions.
+Seeking entry-level opportunities as an **IT Service Desk Analyst, IT Support Engineer, or Technical Support Associate**, where I can apply my technical knowledge, develop practical troubleshooting skills, and grow towards Cloud and Infrastructure Engineering.
+
+### 📫 Connect With Me
+
+- **LinkedIn:** [https://www.linkedin.com/in/anshul-shrivastava-da]
